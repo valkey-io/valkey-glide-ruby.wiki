@@ -1,3 +1,16 @@
+Bitmap |  Operations on the Bitmap data type
+-- | --
+bitcount | Not Implemented Yet
+bitfield | Not Implemented Yet
+bitfield_ro | Not Implemented Yet
+bitop | Not Implemented Yet
+bitpos | Not Implemented Yet
+getbit | Not Implemented Yet
+setbit | Not Implemented Yet
+
+
+cmd | Status
+-- | --
 cmd type | Status
 -- | --
 ping | Not Implemented Yet
@@ -143,7 +156,6 @@ sunion | Not Implemented Yet
 zunionstore | Not Implemented Yet
 lset | Not Implemented Yet
 xclaim | Not Implemented Yet
-bitfield | Not Implemented Yet
 getrange | Not Implemented Yet
 randomkey | Not Implemented Yet
 srandmember | Not Implemented Yet
@@ -151,7 +163,6 @@ dump | Not Implemented Yet
 xinfo consumers | Not Implemented Yet
 xinfo groups | Not Implemented Yet
 xinfo stream | Not Implemented Yet
-setbit | Not Implemented Yet
 smove | Not Implemented Yet
 xrange | Not Implemented Yet
 xdel | Not Implemented Yet
@@ -166,7 +177,6 @@ rpushx | Not Implemented Yet
 sort | Not Implemented Yet
 geoadd | Not Implemented Yet
 zrangebylex | deprecated
-getbit | Not Implemented Yet
 msetnx | Not Implemented Yet
 sdiff | Not Implemented Yet
 setrange | Not Implemented Yet
@@ -175,7 +185,6 @@ zpopmax | Not Implemented Yet
 georadius_ro | Deprecated
 georadius | Deprecated
 pfmerge | Not Implemented Yet
-bitcount | Not Implemented Yet
 sdiffstore | Not Implemented Yet
 touch | Not Implemented Yet
 smismember | Not Implemented Yet
@@ -188,7 +197,6 @@ lpos | Not Implemented Yet
 geopos | Not Implemented Yet
 xautoclaim | Not Implemented Yet
 zmscore | Not Implemented Yet
-bitop | Not Implemented Yet
 lastsave | Not Implemented Yet
 geosearch | Not Implemented Yet
 function delete | Not Implemented Yet
@@ -202,12 +210,10 @@ function stats | Not Implemented Yet
 zlexcount | Not Implemented Yet
 zrandmember | Not Implemented Yet
 replicaof | API not required
-bitfield_ro | Not Implemented Yet
 fcall | Not Implemented Yet
 zdiffstore | Not Implemented Yet
 move | Not Implemented Yet
 geohash | Not Implemented Yet
-bitpos | Not Implemented Yet
 substr | Deprecated
 zdiff | Not Implemented Yet
 zrangestore | Not Implemented Yet
