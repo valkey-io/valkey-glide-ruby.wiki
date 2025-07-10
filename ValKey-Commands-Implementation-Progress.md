@@ -1,12 +1,12 @@
 Bitmap |  Operations on the Bitmap data type
 -- | --
-bitcount | Not Implemented Yet
-bitfield | Not Implemented Yet
+bitcount | Done
+bitfield | Done
 bitfield_ro | Not Implemented Yet
-bitop | Not Implemented Yet
-bitpos | Not Implemented Yet
-getbit | Not Implemented Yet
-setbit | Not Implemented Yet
+bitop | Done
+bitpos | Done
+getbit | Done
+setbit | Done
 
 
 cmd | Status
