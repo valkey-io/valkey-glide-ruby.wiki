@@ -1,247 +1,453 @@
-Bitmap |  Operations on the Bitmap data type
+BITMAP|  Operations on the Bitmap data type
 -- | --
 bitcount | Done
 bitfield | Done
-bitfield_ro | Not Implemented Yet
+bitfield_ro | Not implemented yet
 bitop | Done
 bitpos | Done
 getbit | Done
 setbit | Done
 
 
-cmd | Status
+SERVER| desc
 -- | --
-cmd type | Status
+acl | Not implemented yet
+bgrewriteaof | Not implemented yet
+bgsave | Not implemented yet
+cat | Not implemented yet
+command | Not implemented yet
+commandlog | Not implemented yet
+config | Not implemented yet
+count | Not implemented yet
+dbsize | Not implemented yet
+debug | Not implemented yet
+deluser | Not implemented yet
+docs | Not implemented yet
+doctor | Not implemented yet
+dryrun | Not implemented yet
+failover | Not implemented yet
+flushall | Not implemented yet
+flushdb | Not implemented yet
+genpass | Not implemented yet
+get | Not implemented yet
+getkeys | Not implemented yet
+getkeysandflags | Not implemented yet
+getuser | Not implemented yet
+graph | Not implemented yet
+help | Not implemented yet
+histogram | Not implemented yet
+history | Not implemented yet
+info | Not implemented yet
+lastsave | Not implemented yet
+latency | Not implemented yet
+latest | Not implemented yet
+len | Not implemented yet
+list | Not implemented yet
+load | Not implemented yet
+loadex | Not implemented yet
+log | Not implemented yet
+lolwut | Not implemented yet
+malloc-stats | Not implemented yet
+memory | Not implemented yet
+module | Not implemented yet
+monitor | Not implemented yet
+psync | Not implemented yet
+purge | Not implemented yet
+replconf | Not implemented yet
+replicaof | Not implemented yet
+reset | Not implemented yet
+resetstat | Not implemented yet
+restore-asking | Not implemented yet
+rewrite | Not implemented yet
+role | Not implemented yet
+save | Not implemented yet
+set | Not implemented yet
+setuser | Not implemented yet
+shutdown | Not implemented yet
+slaveof | Not implemented yet
+slowlog | Not implemented yet
+stats | Not implemented yet
+swapdb | Not implemented yet
+sync | Not implemented yet
+time | Not implemented yet
+unload | Not implemented yet
+usage | Not implemented yet
+users | Not implemented yet
+whoami | Not implemented yet
+
+
+STRING| desc
 -- | --
-ping | Not Implemented Yet
-info | Not Implemented Yet
-Config get | Not Implemented Yet
-Config set | Not Implemented Yet
-Config rewrite | Not Implemented Yet
-Config resetstat | Not Implemented Yet
-incrby | Not Implemented Yet
-incr | Not Implemented Yet
-incrbyfloat | Not Implemented Yet
-decr | Not Implemented Yet
-decrby | Not Implemented Yet
-del | Not Implemented Yet
-select | Not Implemented Yet
-client ID | Not Implemented Yet
-multi | Not Implemented Yet
-exec | Not Implemented Yet
-client getname | Not Implemented Yet
-auth | API not required
-set | Not Implemented Yet
-mset | Not Implemented Yet
-mget | Not Implemented Yet
-get | Not Implemented Yet
-hset | Not Implemented Yet
-sadd | Not Implemented Yet
-srem | Not Implemented Yet
-smembers | Not Implemented Yet
-scard | Not Implemented Yet
-hmset | deprecated
-exists | Not Implemented Yet
-command | N/A
-readonly | N/A
-hget | Not Implemented Yet
-hgetall | Not Implemented Yet
-hdel | Not Implemented Yet
-hmget | Not Implemented Yet
-hexists | Not Implemented Yet
-hincrby | Not Implemented Yet
-hincrbyfloat | Not Implemented Yet
-expire | Not Implemented Yet
-pexpireat | Not Implemented Yet
-pexpire | Not Implemented Yet
-expireat | Not Implemented Yet
-lpush | Not Implemented Yet
-lpop | Not Implemented Yet
-rpush | Not Implemented Yet
-rpop | Not Implemented Yet
-rpoplpush | deprecated
-llen | Not Implemented Yet
-lrem | Not Implemented Yet
-ltrim | Not Implemented Yet
-lrange | Not Implemented Yet
-unlink | Not Implemented Yet
-ttl | Not Implemented Yet
-publish | Not Implemented Yet
-subscribe | Not Implemented Yet
-eval | Not Implemented Yet
-evalsha | Not Implemented Yet
-script API (load + eval) | Not Implemented Yet
-script exists | Not Implemented Yet
-script flush | Not Implemented Yet
-script kill | Not Implemented Yet
-scan | Not Implemented Yet
-zrangebyscore | deprecated
-zremrangebyscore | Not Implemented Yet
-setnx | deprecated
-bgsave | Not needed
-setex | deprecated
-zadd | Not Implemented Yet
-zrem | Not Implemented Yet
-zrange | Not Implemented Yet
-unsubscribe | Not Implemented Yet
-psubscribe | Not Implemented Yet
-zcard | Not Implemented Yet
-type | Not Implemented Yet
-echo | Not Implemented Yet
-brpop | Not Implemented Yet
-zremrangebyrank | Not Implemented Yet
-psetex | deprecated
-flushall | Not Implemented Yet
-sscan | Not Implemented Yet
-flushdb | Not Implemented Yet
-xadd | Not Implemented Yet
-hlen | Not Implemented Yet
-hsetnx | Not Implemented Yet
-zrevrangebyscore | deprecated
-watch | Not Implemented Yet
-sismember | Not Implemented Yet
-pttl | Not Implemented Yet
-zscore | Not Implemented Yet
-dbsize | Not Implemented Yet
-zrevrange | deprecated
-hscan | Not Implemented Yet
-unwatch | Not Implemented Yet
-hkeys | Not Implemented Yet
-xread | Not Implemented Yet
-readwrite | API not required
-zcount | Not Implemented Yet
-time | Not Implemented Yet
-append | Not Implemented Yet
-rename | Not Implemented Yet
-lindex | Not Implemented Yet
-punsubscribe | Not Implemented Yet
-persist | Not Implemented Yet
-strlen | Not Implemented Yet
-zincrby | Not Implemented Yet
-xgroup create | Not Implemented Yet
-xgroup createconsumer | Not Implemented Yet
-xgroup delconsumer | Not Implemented Yet
-xgroup destroy | Not Implemented Yet
-xgroup setid | Not Implemented Yet
-getset | Deprecated
-blpop | Not Implemented Yet
-zscan | Not Implemented Yet
-xreadgroup | Not Implemented Yet
-pfadd | Not Implemented Yet
-renamenx | Not Implemented Yet
-zpopmin | Not Implemented Yet
-pfcount | Not Implemented Yet
-wait | Not Implemented Yet
-spop | Not Implemented Yet
-restore | Not Implemented Yet
-hvals | Not Implemented Yet
-sinter | Not Implemented Yet
-xtrim | Not Implemented Yet
-zrank | Not Implemented Yet
-zinterstore | Not Implemented Yet
-xack | Not Implemented Yet
-object encoding | Not Implemented Yet
-object freq | Not Implemented Yet
-object idletime | Not Implemented Yet
-object refcount | Not Implemented Yet
-spublish | Not Implemented Yet
-ssubscribe | Not Implemented Yet
-zrevrank | Not Implemented Yet
-pubsub channels | Not Implemented Yet
-pubsub numpat | Not Implemented Yet
-pubsub numsub | Not Implemented Yet
-pubsub shardchannels | Not Implemented Yet
-pubsub shardnumsub | Not Implemented Yet
-sunion | Not Implemented Yet
-zunionstore | Not Implemented Yet
-lset | Not Implemented Yet
-xclaim | Not Implemented Yet
-getrange | Not Implemented Yet
-randomkey | Not Implemented Yet
-srandmember | Not Implemented Yet
-dump | Not Implemented Yet
-xinfo consumers | Not Implemented Yet
-xinfo groups | Not Implemented Yet
-xinfo stream | Not Implemented Yet
-smove | Not Implemented Yet
-xrange | Not Implemented Yet
-xdel | Not Implemented Yet
-linsert | Not Implemented Yet
-xlen | Not Implemented Yet
-xpending | Not Implemented Yet
-discard | API not required
-sunionstore | Not Implemented Yet
-xrevrange | Not Implemented Yet
-bzpopmin | Not Implemented Yet
-rpushx | Not Implemented Yet
-sort | Not Implemented Yet
-geoadd | Not Implemented Yet
-zrangebylex | deprecated
-msetnx | Not Implemented Yet
-sdiff | Not Implemented Yet
-setrange | Not Implemented Yet
-sinterstore | Not Implemented Yet
-zpopmax | Not Implemented Yet
-georadius_ro | Deprecated
-georadius | Deprecated
-pfmerge | Not Implemented Yet
-sdiffstore | Not Implemented Yet
-touch | Not Implemented Yet
-smismember | Not Implemented Yet
-zremrangebylex | Not Implemented Yet
-zrevrangebylex | deprecated
-lpushx | Not Implemented Yet
-copy | Not Implemented Yet
-hrandfield | Not Implemented Yet
-lpos | Not Implemented Yet
-geopos | Not Implemented Yet
-xautoclaim | Not Implemented Yet
-zmscore | Not Implemented Yet
-lastsave | Not Implemented Yet
-geosearch | Not Implemented Yet
-function delete | Not Implemented Yet
-function dump | Not Implemented Yet
-function flush | Not Implemented Yet
-function kill | Not Implemented Yet
-function list | Not Implemented Yet
-function load | Not Implemented Yet
-function restore | Not Implemented Yet
-function stats | Not Implemented Yet
-zlexcount | Not Implemented Yet
-zrandmember | Not Implemented Yet
-replicaof | API not required
-fcall | Not Implemented Yet
-zdiffstore | Not Implemented Yet
-move | Not Implemented Yet
-geohash | Not Implemented Yet
-substr | Deprecated
-zdiff | Not Implemented Yet
-zrangestore | Not Implemented Yet
-geodist | Not Implemented Yet
-georadiusbymember | Deprecated
-bzpopmax | Not Implemented Yet
-zinter | Not Implemented Yet
-georadiusbymember_ro | Deprecated
-sunsubscribe | Not Implemented Yet
-zunion | Not Implemented Yet
-sortstore | Not Implemented Yet
-sort_ro | Not Implemented Yet
-fcall_ro | Not Implemented Yet
-lmpop | Not Implemented Yet
-geosearchstore | Not Implemented Yet
-zintercard | Not Implemented Yet
-zmpop | Not Implemented Yet
-bzmpop | Not Implemented Yet
-lcs | Not Implemented Yet
-lolwut | Not Implemented Yet
-expiretime | Not Implemented Yet
-pexpiretime | Not Implemented Yet
-hstrlen | Not Implemented Yet
-blmove | Not Implemented Yet
-blmpop | Not Implemented Yet
-brpoplpush | deprecated
-lmove | Not Implemented Yet
-sintercard | Not Implemented Yet
-getdel | Not Implemented Yet
-getex | Not Implemented Yet
-quit | API not required
+append | Not implemented yet
+decr | Not implemented yet
+decrby | Not implemented yet
+delifeq | Not implemented yet
+get | Not implemented yet
+getdel | Not implemented yet
+getex | Not implemented yet
+getrange | Not implemented yet
+getset | Not implemented yet
+incr | Not implemented yet
+incrby | Not implemented yet
+incrbyfloat | Not implemented yet
+lcs | Not implemented yet
+mget | Not implemented yet
+mset | Not implemented yet
+msetnx | Not implemented yet
+psetex | Not implemented yet
+set | Not implemented yet
+setex | Not implemented yet
+setnx | Not implemented yet
+setrange | Not implemented yet
+strlen | Not implemented yet
+substr | Not implemented yet
+
+
+CLUSTER| desc
+-- | --
+addslots | Not implemented yet
+addslotsrange | Not implemented yet
+asking | Not implemented yet
+bumpepoch | Not implemented yet
+cluster | Not implemented yet
+count-failure-reports | Not implemented yet
+countkeysinslot | Not implemented yet
+delslots | Not implemented yet
+delslotsrange | Not implemented yet
+failover | Not implemented yet
+flushslot | Not implemented yet
+flushslots | Not implemented yet
+forget | Not implemented yet
+getkeysinslot | Not implemented yet
+help | Not implemented yet
+info | Not implemented yet
+keyslot | Not implemented yet
+links | Not implemented yet
+meet | Not implemented yet
+myid | Not implemented yet
+myshardid | Not implemented yet
+nodes | Not implemented yet
+readonly | Not implemented yet
+readwrite | Not implemented yet
+replicas | Not implemented yet
+replicate | Not implemented yet
+reset | Not implemented yet
+saveconfig | Not implemented yet
+set-config-epoch | Not implemented yet
+setslot | Not implemented yet
+shards | Not implemented yet
+slaves | Not implemented yet
+slot-stats | Not implemented yet
+slots | Not implemented yet
+
+
+CONNECTION| desc
+-- | --
+auth | Not implemented yet
+caching | Not implemented yet
+capa | Not implemented yet
+client | Not implemented yet
+echo | Not implemented yet
+getname | Not implemented yet
+getredir | Not implemented yet
+hello | Not implemented yet
+help | Not implemented yet
+id | Not implemented yet
+import-source | Not implemented yet
+info | Not implemented yet
+kill | Not implemented yet
+list | Not implemented yet
+no-evict | Not implemented yet
+no-touch | Not implemented yet
+pause | Not implemented yet
+ping | Not implemented yet
+quit | Not implemented yet
+reply | Not implemented yet
+reset | Not implemented yet
+select | Not implemented yet
+setinfo | Not implemented yet
+setname | Not implemented yet
+tracking | Not implemented yet
+trackinginfo | Not implemented yet
+unblock | Not implemented yet
+unpause | Not implemented yet
+
+
+
+
+
+LIST| desc
+-- | --
+blmove | Not implemented yet
+blmpop | Not implemented yet
+blpop | Not implemented yet
+brpop | Not implemented yet
+brpoplpush | Not implemented yet
+lindex | Not implemented yet
+linsert | Not implemented yet
+llen | Not implemented yet
+lmove | Not implemented yet
+lmpop | Not implemented yet
+lpop | Not implemented yet
+lpos | Not implemented yet
+lpush | Not implemented yet
+lpushx | Not implemented yet
+lrange | Not implemented yet
+lrem | Not implemented yet
+lset | Not implemented yet
+ltrim | Not implemented yet
+rpop | Not implemented yet
+rpoplpush | Not implemented yet
+rpush | Not implemented yet
+rpushx | Not implemented yet
+
+
+SORTED_SET| desc
+-- | --
+bzmpop | Not implemented yet
+bzpopmax | Not implemented yet
+bzpopmin | Not implemented yet
+zadd | Not implemented yet
+zcard | Not implemented yet
+zcount | Not implemented yet
+zdiff | Not implemented yet
+zdiffstore | Not implemented yet
+zincrby | Not implemented yet
+zinter | Not implemented yet
+zintercard | Not implemented yet
+zinterstore | Not implemented yet
+zlexcount | Not implemented yet
+zmpop | Not implemented yet
+zmscore | Not implemented yet
+zpopmax | Not implemented yet
+zpopmin | Not implemented yet
+zrandmember | Not implemented yet
+zrange | Not implemented yet
+zrangebylex | Not implemented yet
+zrangebyscore | Not implemented yet
+zrangestore | Not implemented yet
+zrank | Not implemented yet
+zrem | Not implemented yet
+zremrangebylex | Not implemented yet
+zremrangebyrank | Not implemented yet
+zremrangebyscore | Not implemented yet
+zrevrange | Not implemented yet
+zrevrangebylex | Not implemented yet
+zrevrangebyscore | Not implemented yet
+zrevrank | Not implemented yet
+zscan | Not implemented yet
+zscore | Not implemented yet
+zunion | Not implemented yet
+zunionstore | Not implemented yet
+
+
+GENERIC| desc
+-- | --
+copy | Not implemented yet
+del | Not implemented yet
+dump | Not implemented yet
+encoding | Not implemented yet
+exists | Not implemented yet
+expire | Not implemented yet
+expireat | Not implemented yet
+expiretime | Not implemented yet
+freq | Not implemented yet
+help | Not implemented yet
+idletime | Not implemented yet
+keys | Not implemented yet
+migrate | Not implemented yet
+move | Not implemented yet
+object | Not implemented yet
+persist | Not implemented yet
+pexpire | Not implemented yet
+pexpireat | Not implemented yet
+pexpiretime | Not implemented yet
+pttl | Not implemented yet
+randomkey | Not implemented yet
+refcount | Not implemented yet
+rename | Not implemented yet
+renamenx | Not implemented yet
+restore | Not implemented yet
+scan | Not implemented yet
+sort | Not implemented yet
+sort_ro | Not implemented yet
+touch | Not implemented yet
+ttl | Not implemented yet
+type | Not implemented yet
+unlink | Not implemented yet
+wait | Not implemented yet
+waitaof | Not implemented yet
+
+
+TRANSACTIONS| desc
+-- | --
+discard | Not implemented yet
+exec | Not implemented yet
+multi | Not implemented yet
+unwatch | Not implemented yet
+watch | Not implemented yet
+
+
+SCRIPTING| desc
+-- | --
+debug | Not implemented yet
+delete | Not implemented yet
+dump | Not implemented yet
+eval | Not implemented yet
+evalsha | Not implemented yet
+evalsha_ro | Not implemented yet
+eval_ro | Not implemented yet
+exists | Not implemented yet
+fcall | Not implemented yet
+fcall_ro | Not implemented yet
+flush | Not implemented yet
+function | Not implemented yet
+help | Not implemented yet
+kill | Not implemented yet
+list | Not implemented yet
+load | Not implemented yet
+restore | Not implemented yet
+script | Not implemented yet
+show | Not implemented yet
+stats | Not implemented yet
+
+
+GEO| desc
+-- | --
+geoadd | Not implemented yet
+geodist | Not implemented yet
+geohash | Not implemented yet
+geopos | Not implemented yet
+georadius | Not implemented yet
+georadiusbymember | Not implemented yet
+georadiusbymember_ro | Not implemented yet
+georadius_ro | Not implemented yet
+geosearch | Not implemented yet
+geosearchstore | Not implemented yet
+
+
+HASH| desc
+-- | --
+hdel | Not implemented yet
+hexists | Not implemented yet
+hget | Not implemented yet
+hgetall | Not implemented yet
+hincrby | Not implemented yet
+hincrbyfloat | Not implemented yet
+hkeys | Not implemented yet
+hlen | Not implemented yet
+hmget | Not implemented yet
+hmset | Not implemented yet
+hrandfield | Not implemented yet
+hscan | Not implemented yet
+hset | Not implemented yet
+hsetnx | Not implemented yet
+hstrlen | Not implemented yet
+hvals | Not implemented yet
+
+
+HYPERLOGLOG| desc
+-- | --
+pfadd | Not implemented yet
+pfcount | Not implemented yet
+pfdebug | Not implemented yet
+pfmerge | Not implemented yet
+pfselftest | Not implemented yet
+
+
+PUBSUB| desc
+-- | --
+channels | Not implemented yet
+help | Not implemented yet
+numpat | Not implemented yet
+numsub | Not implemented yet
+psubscribe | Not implemented yet
+publish | Not implemented yet
+pubsub | Not implemented yet
+punsubscribe | Not implemented yet
+shardchannels | Not implemented yet
+shardnumsub | Not implemented yet
+spublish | Not implemented yet
+ssubscribe | Not implemented yet
+subscribe | Not implemented yet
+sunsubscribe | Not implemented yet
+unsubscribe | Not implemented yet
+
+
+SET| desc
+-- | --
+sadd | Not implemented yet
+scard | Not implemented yet
+sdiff | Not implemented yet
+sdiffstore | Not implemented yet
+sinter | Not implemented yet
+sintercard | Not implemented yet
+sinterstore | Not implemented yet
+sismember | Not implemented yet
+smembers | Not implemented yet
+smismember | Not implemented yet
+smove | Not implemented yet
+spop | Not implemented yet
+srandmember | Not implemented yet
+srem | Not implemented yet
+sscan | Not implemented yet
+sunion | Not implemented yet
+sunionstore | Not implemented yet
+
+
+SENTINEL| desc
+-- | --
+ckquorum | Not implemented yet
+config | Not implemented yet
+debug | Not implemented yet
+failover | Not implemented yet
+flushconfig | Not implemented yet
+get-master-addr-by-name | Not implemented yet
+get-primary-addr-by-name | Not implemented yet
+help | Not implemented yet
+info-cache | Not implemented yet
+is-master-down-by-addr | Not implemented yet
+is-primary-down-by-addr | Not implemented yet
+master | Not implemented yet
+masters | Not implemented yet
+monitor | Not implemented yet
+myid | Not implemented yet
+pending-scripts | Not implemented yet
+primaries | Not implemented yet
+primary | Not implemented yet
+remove | Not implemented yet
+replicas | Not implemented yet
+reset | Not implemented yet
+sentinel | Not implemented yet
+sentinels | Not implemented yet
+set | Not implemented yet
+simulate-failure | Not implemented yet
+slaves | Not implemented yet
+
+
+STREAM| desc
+-- | --
+consumers | Not implemented yet
+create | Not implemented yet
+createconsumer | Not implemented yet
+delconsumer | Not implemented yet
+destroy | Not implemented yet
+groups | Not implemented yet
+help | Not implemented yet
+setid | Not implemented yet
+stream | Not implemented yet
+xack | Not implemented yet
+xadd | Not implemented yet
+xautoclaim | Not implemented yet
+xclaim | Not implemented yet
+xdel | Not implemented yet
+xgroup | Not implemented yet
+xinfo | Not implemented yet
+xlen | Not implemented yet
+xpending | Not implemented yet
+xrange | Not implemented yet
+xread | Not implemented yet
+xreadgroup | Not implemented yet
+xrevrange | Not implemented yet
+xsetid | Not implemented yet
+xtrim | Not implemented yet
