@@ -78,28 +78,28 @@ whoami | Not implemented yet
 
 STRING| desc
 -- | --
-append | Not implemented yet
-decr | Not implemented yet
-decrby | Not implemented yet
+append | Done
+decr | Done
+decrby | Done
 delifeq | Not implemented yet
-get | Not implemented yet
-getdel | Not implemented yet
-getex | Not implemented yet
-getrange | Not implemented yet
-getset | Not implemented yet
-incr | Not implemented yet
-incrby | Not implemented yet
-incrbyfloat | Not implemented yet
+get | Done
+getdel | Done
+getex | Done
+getrange | Done
+getset | Done
+incr | Done
+incrby | Done
+incrbyfloat | Done
 lcs | Not implemented yet
-mget | Not implemented yet
-mset | Not implemented yet
-msetnx | Not implemented yet
-psetex | Not implemented yet
-set | Not implemented yet
-setex | Not implemented yet
-setnx | Not implemented yet
-setrange | Not implemented yet
-strlen | Not implemented yet
+mget | Done
+mset | Done
+msetnx | Done
+psetex | Done
+set | Done
+setex | Done
+setnx | Done
+setrange | Done
+strlen | Done
 substr | Not implemented yet
 
 
