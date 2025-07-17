@@ -2,7 +2,7 @@ Group | progress | notes
 -- | -- | --
 BITMAP | 100% completed | 
 GENERIC | 100% completed |
-HYPERLOGLOG  | %100 completed |
+HYPERLOGLOG  | 100% completed |
 String | 80% completed | substr,lcs,delifeq are missing
 LIST | 95% completed | missing commands: lmpop, blmpop
 CONNECTION | 5% completed | only a few commands implemented and not really tested
