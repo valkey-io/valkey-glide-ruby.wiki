@@ -2,7 +2,7 @@ Group | progress | notes
 -- | -- | --
 BITMAP | 99% completed | bitfield_ro is missing
 String | 80% completed | substr,lcs,delifeq are missing
-GENERIC | 99% completed | need to check if there is a command missing
+GENERIC | 100% completed |
 LIST | 95% completed | missing commands: lmpop, blmpop
 CONNECTION | 5% completed | only a few commands implemented and not really tested
 SORTED_SET |  %0 completed | work in progress - @roshanavand
