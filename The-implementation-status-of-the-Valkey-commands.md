@@ -1,8 +1,9 @@
 Group | progress | notes
 -- | -- | --
-BITMAP | 99% completed | bitfield_ro is missing
-String | 80% completed | substr,lcs,delifeq are missing
+BITMAP | 100% completed | 
 GENERIC | 100% completed |
+HYPERLOGLOG  | %100 completed |
+String | 80% completed | substr,lcs,delifeq are missing
 LIST | 95% completed | missing commands: lmpop, blmpop
 CONNECTION | 5% completed | only a few commands implemented and not really tested
 SORTED_SET |  %0 completed | work in progress - @roshanavand
@@ -13,7 +14,6 @@ SERVER | %0 completed |
 CLUSTER | %0 completed |
 TRANSACTIONS | %0 completed |
 SCRIPTING | %0 completed | 
-HYPERLOGLOG  | %100 completed |
 PUBSUB| %0 completed |
 SENTINEL | %0 completed |
 STREAM | %0 completed |
