@@ -6,7 +6,7 @@ HYPERLOGLOG  | 100% completed |
 String | 80% completed | lcs,delifeq are missing
 LIST | 95% completed | missing commands: lmpop, blmpop
 CONNECTION | 5% completed | only a few commands implemented and not really tested
-SORTED_SET |  %0 completed | work in progress - @roshanavand
+SORTED_SET |  %15 completed | work in progress - @roshanavand
 HASH  | %0 completed | work in progress - @roharon
 SET | %0 completed | work in progress - @ajrav11
 GEO  | %20 completed | work in progress - @alireza-nobakht
