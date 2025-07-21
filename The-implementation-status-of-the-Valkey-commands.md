@@ -4,7 +4,7 @@ BITMAP | 100% completed |
 GENERIC | 100% completed |
 GEO  | 100% completed |
 HYPERLOGLOG  | 100% completed |
-String | 90% completed | lcs is missing
+String | 95% completed | lcs is missing
 LIST | 95% completed | missing commands: lmpop, blmpop
 CONNECTION | 5% completed | only a few commands implemented and not really tested
 SORTED_SET |  %15 completed | work in progress - @roshanavand
