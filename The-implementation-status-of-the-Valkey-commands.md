@@ -2,7 +2,7 @@ Group | progress | notes
 -- | -- | --
 BITMAP | 100% completed | 
 GENERIC | 100% completed |
-GEO  | %100 completed |
+GEO  | 100% completed |
 HYPERLOGLOG  | 100% completed |
 String | 90% completed | lcs is missing
 LIST | 95% completed | missing commands: lmpop, blmpop
