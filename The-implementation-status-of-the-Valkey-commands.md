@@ -4,7 +4,7 @@ BITMAP | 100% completed |
 GENERIC | 100% completed |
 GEO  | 100% completed |
 HYPERLOGLOG  | 100% completed |
-String | 95% completed | lcs is missing
+String | 100% completed |
 LIST | 100% completed |
 CONNECTION | 5% completed | work in progress @mohsen-alizadeh
 SORTED_SET |  %15 completed | work in progress - @roshanavand
