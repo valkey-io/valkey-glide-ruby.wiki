@@ -5,7 +5,7 @@ GENERIC | 100% completed |
 GEO  | 100% completed |
 HYPERLOGLOG  | 100% completed |
 String | 95% completed | lcs is missing
-LIST | 95% completed | missing commands: lmpop, blmpop
+LIST | 100% completed |
 CONNECTION | 5% completed | work in progress @mohsen-alizadeh
 SORTED_SET |  %15 completed | work in progress - @roshanavand
 HASH  | %0 completed | work in progress - @roharon
