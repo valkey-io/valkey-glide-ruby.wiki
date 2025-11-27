@@ -9,12 +9,13 @@ LIST | 100% completed |
 SCRIPTING | 100% completed |
 FUNCTION | 100% completed |
 CLUSTER | 100% completed |
-CONNECTION | 5% completed | work in progress @mohsen-alizadeh
+MODULE | 100% completed |
+SET | 100% completed |
+CONNECTION | 5% completed | work in progress @pratheep-kumar
+PUBSUB| %0 completed | work in progress - @sasi
 SORTED_SET |  %15 completed | work in progress - @roshanavand
 HASH  | %0 completed | work in progress - @roharon
-SET | %0 completed | work in progress - @ajrav11
 SERVER | %1 completed | work in progress - @alireza-nobakht
 TRANSACTIONS | %0 completed |
-PUBSUB| %0 completed | work in progress - @gurukannappa
 SENTINEL | %0 completed |
 STREAM | %0 completed |
