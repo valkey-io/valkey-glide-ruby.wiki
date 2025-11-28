@@ -11,7 +11,7 @@ FUNCTION | 100% completed |
 CLUSTER | 100% completed |
 MODULE | 100% completed |
 SET | 100% completed |
-CONNECTION | 5% completed | work in progress @pratheep-kumar
+CONNECTION | 100% completed |
 PUBSUB| %0 completed | work in progress - @sasi
 SORTED_SET |  %15 completed | work in progress - @roshanavand
 HASH  | %0 completed | work in progress - @roharon
