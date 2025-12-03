@@ -15,9 +15,9 @@
 | **Pub/Sub** | 13 | 13 | 0 | ✅ 100% | - |
 | **JSON** | 22 | 22 | 0 | ✅ 100% | - |
 | **Vector Search** | 13 | 13 | 0 | ✅ 100% | - |
-| **Sorted Set** | 35 | ~5 | ~30 | 🚧 15% | @roshanavand |
+| **Sorted Set** | 35 | 35 | 0 | ✅ 100% | - |
+| **Hash** | 27 | 27 | 0 | ✅ 100% | xset is not implemented |
+| **Stream** | 21 | 21 | 0 | ✅ 100% | - |
 | **Server** | 62 | ~19 | ~43 | 🚧 1% | @alireza-nobakht |
-| **Hash** | 27 | 0 | 27 | ❌ 0% | @roharon |
 | **Transaction** | 5 | 0 | 5 | ❌ 0% | - |
-| **Stream** | 21 | 0 | 21 | ❌ 0% | - |
 | **Sentinel** | ~14 | 0 | ~14 | ❌ 0% | - |
