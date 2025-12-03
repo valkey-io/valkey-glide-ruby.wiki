@@ -56,11 +56,11 @@
 
 | Command | ID | Missing? | Protobuf Enum | RequestType Enum | Implementation | Notes |
 |---------|-----|----------|---------------|------------------|----------------|-------|
-| `discard` | 1601 | ✅ No | ✅ `Discard` | ✅ `DISCARD` | ✅ Implemented | Just completed |
-| `exec` | 1602 | ✅ No | ✅ `Exec` | ✅ `EXEC` | ✅ Implemented | Just completed |
-| `multi` | 1603 | ✅ No | ✅ `Multi` | ✅ `MULTI` | ✅ Implemented | Just completed |
-| `unwatch` | 1604 | ✅ No | ✅ `UnWatch` | ✅ `UNWATCH` | ✅ Implemented | Just completed |
-| `watch` | 1605 | ✅ No | ✅ `Watch` | ✅ `WATCH` | ✅ Implemented | Just completed |
+| `discard` | 1601 | ✅ No | ❌ Not present | ✅ `DISCARD` | ✅ Implemented | Not in protobuf enum |
+| `exec` | 1602 | ✅ No | ❌ Not present | ✅ `EXEC` | ✅ Implemented | Not in protobuf enum |
+| `multi` | 1603 | ✅ No | ❌ Not present | ✅ `MULTI` | ✅ Implemented | Not in protobuf enum |
+| `unwatch` | 1604 | ✅ No | ✅ `UnWatch` | ✅ `UNWATCH` | ✅ Implemented | Present in protobuf |
+| `watch` | 1605 | ✅ No | ✅ `Watch` | ✅ `WATCH` | ✅ Implemented | Present in protobuf |
 
 ### Sentinel Commands - Not in Enums
 
